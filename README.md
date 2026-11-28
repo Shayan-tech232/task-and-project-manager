@@ -1,4 +1,4 @@
-# Question 2 — Task and Project Manager
+Task and Project Manager
 
 1. Install Node.js 22+ and start MongoDB Community locally, or use a MongoDB Atlas database.
 2. In this folder (beside package.json), run `npm install`. 
