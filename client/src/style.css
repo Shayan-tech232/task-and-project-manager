@@ -1,0 +1,18 @@
+body { background: #f3f5f8; color: #192d42; font-family: "Segoe UI", Arial, sans-serif; }
+.container { max-width: 1080px; }
+.desk-nav { background: white; border-bottom: 1px solid #dbe3eb; }
+.navbar-brand, h1, h2 { font-weight: 700; }
+.nav-link.active { color: #155aa6 !important; }
+h1 { margin-bottom: 1.4rem; letter-spacing: -.045em; }
+h2 { font-size: 1.2rem; }
+.card { border-color: #d4dee7; border-radius: .8rem; overflow-wrap: anywhere; }
+.card-body { padding: 1.4rem; }
+.auth-card { max-width: 28rem; }
+.hero { border-radius: 1rem; padding: clamp(2rem, 7vw, 5rem); background: #193c58; color: white; }
+.hero h1 { max-width: 16ch; font-size: clamp(2.5rem, 5vw, 4rem); }
+.form-label { margin-top: .7rem; font-weight: 550; }
+fieldset > button { margin-top: 1rem; }
+.actions, .task-head { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.task-head { justify-content: space-between; }
+.task-head h2 { margin: 0; }
+.description { white-space: pre-wrap; }
